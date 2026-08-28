@@ -1,0 +1,16 @@
+{
+  "name": "Wellth Lab Affiliate Site",
+  "install": "pip install -r requirements.txt && cd site && npm ci",
+  "terminals": [
+    {
+      "name": "astro-dev",
+      "command": "cd site && npm run dev -- --host 0.0.0.0 --port 4321"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Astro dev server",
+      "port": 4321
+    }
+  ]
+}
